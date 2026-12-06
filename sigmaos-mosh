@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# sigmaos-mosh — mosh mobile shell helper for SigmaOS.
+# Roaming/UDP shell sessions with automatic reconnect.
+# Inspired by mosh(1), et(1), and tmux-resurrect-style persistence.
+#
+# Commands:
+#   sigmaos-mosh connect USER@HOST [PORT]  Start mosh session
+#   sigmaos-mosh server PORT                Start mosh-server manually
+#   sigmaos-mosh info                       mosh version/capabilities
+#   -h, --help                              Show this help
+#
+# Requires mosh + mosh-server on both ends. Exit code: 0 ok, 1 usage,
+# 2 mosh missing.
+
+set -u
+PROG="sigmaos-mosh"
+MOSH="${SIGMAOS_MOSH:-mosh}"
+MOSH_SERVER="${SIGMAOS_MOSH_SERVER:-mosh-server}"
+PORT="${SIGMAOS_MOSH_PORT:-60000}"
+
+usage() {
+    cat <<EOF
+Usage: $PROG <command> [args]
+
+  connect USER@HOST [PORT]   Start mosh session (default port $PORT)
+  server PORT                Run mosh-server manually
+  info                       mosh/mosh-server versions
+  -h, --help                 Show this help
+EOF
+}
+
+have() {
+    command -v "$MOSH" >/dev/null 2>&1 || {
+        echo "$PROG: mosh not installed (sudo pacman -S mosh)" >&2; return 2; }
+}
+
+cmd_connect() {
+    have || return 2
+    local target="${1:-}" port="${2:-$PORT}"
+    [[ -n "$target" ]] || { echo "Usage: $PROG connect USER@HOST [PORT]" >&2; return 1; }
+    exec "$MOSH" -p "$port" "$target"
+}
+
+cmd_server() {
+    command -v "$MOSH_SERVER" >/dev/null 2>&1 || {
+        echo "$PROG: mosh-server not installed" >&2; return 2; }
+    exec "$MOSH_SERVER" new -s -p "${1:-$PORT}" -- "${SHELL:-/bin/bash}"
+}
+
+cmd_info() {
+    have || return 2
+    "$MOSH" --version 2>&1 | head -3
+    command -v "$MOSH_SERVER" >/dev/null 2>&1 && "$MOSH_SERVER" --version 2>&1 | head -2
+}
+
+case "${1:-}" in
+    connect) shift; cmd_connect "$@" ;;
+    server)  shift; cmd_server "$@" ;;
+    info)    cmd_info ;;
+    -h|--help|help) usage; exit 0 ;;
+    "")      usage >&2; exit 1 ;;
+    *) echo "$PROG: unknown command: $1" >&2; usage >&2; exit 1 ;;
+esac
