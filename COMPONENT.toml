@@ -1,0 +1,19 @@
+[component]
+name = "sigmaos-mosh"
+kind = "tool"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+description = "Mosh mobile shell helper with roaming UDP sessions"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["remote-shell"]
+depends_on = ["mosh"]
+
+[maturity]
+status = "Beta"
+test_evidence = "Manual CLI verification; see script --help"
