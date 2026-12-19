@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mosh-maintenance
-description: Maintain SigmaOS-mosh (sigmaos): Mosh mobile shell helper with roaming UDP sessions
+description: "Maintain SigmaOS-mosh (sigmaos): Mosh mobile shell helper with roaming UDP sessions"
 ---
 
 # SigmaOS-mosh Maintenance & Parity Skill
