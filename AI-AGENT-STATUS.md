@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mosh
 - **Description:** Mosh mobile shell helper with roaming UDP sessions
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC + shell tool(s): `sigmaos-mosh`
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~111 LOC + shell tool(s): `sigmaos-mosh`
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
