@@ -4,7 +4,7 @@ Mosh mobile shell helper with roaming UDP sessions
 
 ## Overview
 
-`SigmaOS-mosh` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mosh` — Mosh mobile shell helper with roaming UDP sessions. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
