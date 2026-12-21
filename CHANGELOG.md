@@ -1,12 +1,8 @@
 # Changelog
 
-All notable changes to `SigmaOS-mosh` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Changed
 
-## [Unreleased]
-
-### Added
-
-- Initial SigmaOS component implementation: Mosh mobile shell helper with roaming UDP sessions
+- tools-sigmaos.sh: replace stub with working interconnect tool (2026-12-08, `f3f5008`)
+- Initial component: SigmaOS-mosh (2026-12-06, `e4e59e2`)
