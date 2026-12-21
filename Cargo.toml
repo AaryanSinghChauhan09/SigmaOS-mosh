@@ -3,7 +3,7 @@ name = "sigmaos-mosh"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-mosh"
+description = "Mosh mobile shell helper with roaming UDP sessions"
 [[bin]]
 name = "sigmaos-mosh"
 path = "src/main.rs"
