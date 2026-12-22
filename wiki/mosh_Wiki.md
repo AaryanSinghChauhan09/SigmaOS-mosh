@@ -8,7 +8,7 @@ SigmaOS-mosh is a SigmaOS component. **Kind:** tool · **Category:** sigmaos
 
 **Provides:** `remote-shell`
 
-**Depends on:** `mosh`
+**Depends on:** (none)
 
 **License:** GPL-3.0-or-later · **Maturity:** Beta
 
