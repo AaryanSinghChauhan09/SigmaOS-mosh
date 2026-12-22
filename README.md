@@ -6,7 +6,7 @@
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-mosh`
 - **Tests:** `tests/` present
 - **Provides:** `remote-shell`
-- **Depends on:** `mosh`
+- **Depends on:** —
 
 ## CLI
 
