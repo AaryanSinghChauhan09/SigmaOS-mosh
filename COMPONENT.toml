@@ -12,8 +12,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["remote-shell"]
-depends_on = ["mosh"]
-
+depends_on = []
 [maturity]
 status = "Beta"
 test_evidence = "Manual CLI verification; see script --help"
