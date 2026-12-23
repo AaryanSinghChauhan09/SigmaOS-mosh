@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-mosh` code, tests, manifests, or docu
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "remote-shell" |
-| **Depends on** | "mosh" |
+| **Depends on** | None declared |
 
 ## 2. Current Status
 
