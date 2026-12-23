@@ -2,6 +2,7 @@
 name = "SigmaOS-mosh"
 kind = "tool"
 version = "0.1.0"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Mosh mobile shell helper with roaming UDP sessions"
 
