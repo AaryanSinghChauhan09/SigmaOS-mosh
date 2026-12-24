@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-mosh (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-mosh (sigmaos, Shell).
 ---
 
 # SigmaOS-mosh — Debian & Linux Mint Parity Skill
