@@ -2,8 +2,8 @@
 
 - **Description:** Mosh mobile shell helper with roaming UDP sessions
 - **Kind:** tool
-- **Language:** Rust · **Maturity:** Beta
-- **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-mosh`
+- **Language:** shell · **Maturity:** Beta
+- **Implementation:** shell tool(s): `sigmaos-mosh`
 - **Tests:** `tests/` present
 - **Provides:** `remote-shell`
 
@@ -26,10 +26,6 @@ Manual CLI verification; see script --help
 ## Quick start
 
 ```sh
-(no build recipe — see AGENTS.md)
-```
-
-```sh
 ./sigmaos-mosh --help
 ```
 
@@ -41,7 +37,8 @@ Manual CLI verification; see script --help
 ## Build & Test
 
 ```sh
-(no build recipe — see AGENTS.md)
+bash -n sigmaos-mosh
+./sigmaos-mosh
 ```
 
 ## Agent notes
