@@ -1,6 +1,7 @@
 ## SigmaOS-mosh
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mosh — Development Plan
 - [mosh_Wiki](mosh_Wiki.md) — SigmaOS-mosh Component Wiki
 
 ## Fleet
